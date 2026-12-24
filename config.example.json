@@ -1,0 +1,10 @@
+{
+  "fps": 30,
+  "max_size": 1920,
+  "checks_per_second": 3,
+  "stable_seconds": 0.5,
+  "cooldown_seconds": 15,
+  "save_images": false,
+  "mode": "回放分析",
+  "hotkeys": {"monitor": "F6", "chat": "F7", "capture": "F8", "import_text": "F9"}
+}
